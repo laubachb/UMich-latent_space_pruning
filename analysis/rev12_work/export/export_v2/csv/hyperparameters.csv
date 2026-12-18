@@ -1,0 +1,7 @@
+element,SNAP cutoff (A),SNAP 2Jmax,ChIMES orders (2b/3b/4b),NNP cutoff (A),NNP hidden layers,NNP symmetry functions,GAP cutoff (A),GAP sparse points
+Ni,3.9,8,8/14/3,3.9,24-24,27,3.9,2000
+Cu,4.1,8,18/10/3,4.1,8-8,27,3.9,4000
+Li,5.1,8,6/6/0,5.2,24-24,117,4.8,2000
+Mo,4.6,6,22/10/4,5.2,16-16,39,5.2,2000
+Si,4.9,8,6/10/4,5.2,24-24,27,5.4,1000
+Ge,5.5,8,4/10/4,5.6,24-24,26,5.4,2000

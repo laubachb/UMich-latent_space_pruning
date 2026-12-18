@@ -1,0 +1,85 @@
+element_set,model,metric,shared_pct,sampler_pct,latent_space_pct,residual_pct
+all 6 elements,SNAP,energy,21.9,27.6,5.6,44.8
+all 6 elements,SNAP,force,32.4,11.0,5.7,50.9
+all 6 elements,SNAP,elastic,40.9,16.9,4.6,37.5
+all 6 elements,ChIMES,energy,23.9,25.5,0.0,50.5
+all 6 elements,ChIMES,force,27.1,9.3,3.8,59.8
+all 6 elements,ChIMES,elastic,37.0,22.3,3.0,37.7
+all 6 elements,NNP,energy,42.4,10.5,6.5,40.6
+all 6 elements,NNP,force,30.6,6.2,13.6,49.6
+all 6 elements,NNP,elastic,24.6,27.1,3.8,44.5
+all 6 elements,GAP,energy,26.3,26.0,3.4,44.3
+all 6 elements,GAP,force,19.0,26.2,5.3,49.5
+all 6 elements,GAP,elastic,57.2,9.2,1.4,32.1
+Ni,SNAP,energy,,33.0,10.5,56.5
+Ni,SNAP,force,,14.3,7.7,78.0
+Ni,SNAP,elastic,,39.9,5.6,54.5
+Ni,ChIMES,energy,,30.4,6.2,63.3
+Ni,ChIMES,force,,8.7,18.9,72.4
+Ni,ChIMES,elastic,,40.7,3.3,56.0
+Ni,NNP,energy,,10.9,24.6,64.4
+Ni,NNP,force,,1.9,34.1,64.1
+Ni,NNP,elastic,,40.3,16.6,43.1
+Ni,GAP,energy,,32.5,0.0,67.5
+Ni,GAP,force,,23.3,13.7,63.0
+Ni,GAP,elastic,,60.3,8.8,30.9
+Cu,SNAP,energy,,25.7,4.7,69.6
+Cu,SNAP,force,,23.7,0.0,76.3
+Cu,SNAP,elastic,,39.2,8.5,52.3
+Cu,ChIMES,energy,,26.9,0.0,73.1
+Cu,ChIMES,force,,11.6,0.0,88.4
+Cu,ChIMES,elastic,,29.0,0.0,71.0
+Cu,NNP,energy,,27.5,0.0,72.5
+Cu,NNP,force,,16.3,0.0,83.7
+Cu,NNP,elastic,,30.9,0.0,69.1
+Cu,GAP,energy,,41.3,0.8,57.9
+Cu,GAP,force,,33.8,0.0,66.2
+Cu,GAP,elastic,,31.5,0.0,68.5
+Li,SNAP,energy,,10.4,27.8,61.8
+Li,SNAP,force,,5.3,28.0,66.7
+Li,SNAP,elastic,,5.9,6.7,87.4
+Li,ChIMES,energy,,0.3,21.6,78.1
+Li,ChIMES,force,,0.0,30.8,69.2
+Li,ChIMES,elastic,,0.0,26.9,73.1
+Li,NNP,energy,,18.5,23.6,58.0
+Li,NNP,force,,6.4,45.0,48.6
+Li,NNP,elastic,,0.0,8.8,91.2
+Li,GAP,energy,,14.1,20.5,65.4
+Li,GAP,force,,38.5,17.6,43.8
+Li,GAP,elastic,,5.5,22.5,72.0
+Mo,SNAP,energy,,38.9,7.2,53.9
+Mo,SNAP,force,,41.8,0.0,58.2
+Mo,SNAP,elastic,,19.2,16.7,64.1
+Mo,ChIMES,energy,,27.4,0.0,72.6
+Mo,ChIMES,force,,14.3,0.0,85.7
+Mo,ChIMES,elastic,,32.4,34.4,33.3
+Mo,NNP,energy,,10.4,32.8,56.8
+Mo,NNP,force,,11.9,0.0,88.1
+Mo,NNP,elastic,,17.4,17.3,65.2
+Mo,GAP,energy,,37.3,18.7,44.0
+Mo,GAP,force,,37.6,0.0,62.4
+Mo,GAP,elastic,,3.7,6.4,89.9
+Si,SNAP,energy,,43.1,2.4,54.6
+Si,SNAP,force,,2.3,0.0,97.7
+Si,SNAP,elastic,,26.5,12.4,61.2
+Si,ChIMES,energy,,45.5,0.0,54.5
+Si,ChIMES,force,,5.7,0.0,94.3
+Si,ChIMES,elastic,,28.7,7.4,64.0
+Si,NNP,energy,,37.7,0.0,62.3
+Si,NNP,force,,35.0,0.0,65.0
+Si,NNP,elastic,,79.7,1.3,19.0
+Si,GAP,energy,,38.6,0.0,61.4
+Si,GAP,force,,54.7,5.5,39.8
+Si,GAP,elastic,,17.6,0.0,82.4
+Ge,SNAP,energy,,56.9,0.0,43.1
+Ge,SNAP,force,,19.7,26.5,53.8
+Ge,SNAP,elastic,,9.7,5.6,84.6
+Ge,ChIMES,energy,,55.4,0.0,44.6
+Ge,ChIMES,force,,29.4,15.7,54.9
+Ge,ChIMES,elastic,,51.4,0.7,47.9
+Ge,NNP,energy,,17.4,2.9,79.7
+Ge,NNP,force,,6.6,23.9,69.5
+Ge,NNP,elastic,,23.7,0.0,76.3
+Ge,GAP,energy,,58.7,7.1,34.2
+Ge,GAP,force,,56.5,11.0,32.5
+Ge,GAP,elastic,,6.6,5.8,87.5

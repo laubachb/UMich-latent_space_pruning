@@ -1,0 +1,7 @@
+element,n_symmetry_functions,n_with_max_below_1e-10,n_with_max_below_1e-4
+Ni,27,0,1
+Cu,27,0,1
+Li,117,34,48
+Mo,39,0,0
+Si,27,0,0
+Ge,26,8,10
