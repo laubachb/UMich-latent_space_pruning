@@ -1,0 +1,1 @@
+{"method": "fillopt-soap_mean", "dataset": "Ge", "percent": 5, "replicate": 1, "seed": null, "n_original": 228, "n_selected": 11, "selected_indices": [6, 55, 88, 145, 166, 180, 183, 193, 200, 203, 216], "objective": "frame mean fill distance", "space": "soap_mean (z-scored)", "fill": 4.4190251540329495, "solver": "HiGHS MILP, optimal"}

@@ -1,40 +1,45 @@
-# ── Raw ChIMES descriptor inputs (large; generated externally) ─────────────────
-descriptors/chimes/natoms.txt
-descriptors/chimes/A.txt
+# ── Data that is never committed ──────────────────────────────────────────────
+# mlearn benchmark frames (public; fetched by scripts/fetch_mlearn_data.py)
+external/mlearn/
+# ChIMES fits of T. Sundberg (A matrices, b vectors, training trajectories, params)
+external/chimes/
+# any ChIMES A matrix, wherever it lives
+A.txt
+*_A.txt
+A_*.txt
+# outputs of the original Si study kept for provenance (per-descriptor scripts, cuts, caches)
+legacy_si/
+# the Si study's data.json (identical to external/mlearn/Si/training.json)
+data.json
+# manuscript drafts
+writing/
 
-# ── Generated outputs (descriptor + FPS pruning runs) ─────────────────────────
-descriptors/*/replicates_structure_pruning_modified/
-descriptors/*/replicates_structure_pruning/
-descriptors/*/structure_level_pruned/
-descriptors/behler/random_replicates_structure_pruning/
-random_replicates_structure_pruning/
+# ── Results: large / regenerable files are ignored, small tables are tracked ────
+results/*/descriptors/*.npy
+results/*/descriptors/*.npz
+results/*/logs/
+results/slurm_*.log
+results/*/analysis/distance_histograms.csv
+results/*/analysis/embeddings.csv
+results/*/analysis/quests.csv
+results/*/analysis/label_coverage.csv
+# tracked: results/<ds>/selection/*.json (selections), results/<ds>/analysis/{composition,
+# dimensionality,distance_selection}.csv, results/<ds>/descriptors/*.json (provenance)
 
-# ── Intermediate descriptor files ─────────────────────────────────────────────
-descriptors/chimes/frames_descriptors.pkl
+# ── Figures: only the gnuplot publication figures are tracked ──────────────────
+figures/*
+!figures/*/
+figures/*/*
+!figures/*/fig_*.png
 
-# Cached raw (pre-standardization) structure-descriptor matrices written by each
-# descriptors/*/compute_and_prune.py so the expensive descriptor evaluation runs
-# only once. Regenerable; delete a .npy to force that descriptor to recompute.
-descriptors/*/structure_descriptors_*.npy
+# ── Machine-specific tool paths ───────────────────────────────────────────────
+configs/local_paths.json
 
-# Scratch dirs left by maml/LAMMPS static calculators
-descriptors/*/tmp*/
-
-# ── Clustering descriptor cache (regenerable via clustering/compute_descriptor_matrices.py) ──
-# Large per-frame descriptor matrices are cached locally but not committed (they
-# require dscribe / maml+LAMMPS / ChIMES to regenerate). The small result CSVs in
-# clustering/cache/ (metadata, metrics, entropy, distance stats) ARE tracked.
-clustering/cache/*.npy
-clustering/cache/*.csv
-
-# ── UMAP local env / cache ────────────────────────────────────────────────────
+# ── UMAP local env (descriptors come from the lsp cache) ─────────────────────
 analysis/umap/.venv/
 analysis/umap/.micromamba/
 analysis/umap/.conda-pkgs/
 analysis/umap/.cache/
-# Regenerable UMAP descriptor caches (build via unsupervised scripts; see READMEs)
-analysis/umap/descriptor_cache/*.npz
-analysis/umap/unsupervised/data/*.npz
 
 # ── Python ────────────────────────────────────────────────────────────────────
 .venv/
@@ -42,13 +47,28 @@ __pycache__/
 *.pyc
 *.pyo
 .ipynb_checkpoints/
-
-# ── macOS ─────────────────────────────────────────────────────────────────────
-.DS_Store
-
-# ── Editor / tooling ──────────────────────────────────────────────────────────
-.claude/
 *.egg-info/
 dist/
 build/
 .env
+
+# ── Editor / OS ───────────────────────────────────────────────────────────────
+.claude/
+.DS_Store
+*.log
+
+# maml/LAMMPS scratch directories (created in the working directory)
+tmp*/
+
+# exported training-subset archives (tens of GB; regenerate with scripts/export_training_subsets.py)
+results/*.tar.gz
+results/*.tar
+
+# outputs of the legacy-reproduction config (tests/test_legacy_si.py); regenerable
+results/si_legacy/
+figures/si_legacy*/
+plotting/data/si_legacy*/
+
+# reference values of the earlier direct QUESTS evaluation (tests/test_quests_frame_kernel.py)
+results/reference_10rep/
+results/*/descriptors/quests_frame_kernel.npy

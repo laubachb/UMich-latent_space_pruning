@@ -1,7 +1,7 @@
 [project]
 name = "umich-latent-space-pruning"
 version = "0.1.0"
-description = "Descriptor-induced sampling bias in MLIPs: descriptor FPS pruning, latent-space information, and physics-encoding analysis for Si datasets."
+description = "Descriptor-induced sampling bias in MLIPs: latent spaces of SOAP / Behler-Parrinello / bispectrum / MTP / ChIMES descriptors, subsampling (FPS, k-medoids, leverage) and information analyses on the Zuo et al. 2020 benchmark datasets."
 readme = "README.md"
 requires-python = ">=3.12,<3.14"
 
@@ -19,10 +19,11 @@ dependencies = [
     "pymatgen==2026.5.4",    # deserialize data.json
     "monty==2026.7.16",
     "skmatter==0.3.3",       # Farthest Point Sampling
-    "umap-learn>=0.5.3",     # analysis/umap unsupervised visualizations
     # maml still does `import pkg_resources`, which setuptools removed in v81.
     # Keep setuptools below 81 or the Bispectrum/Behler describers fail to import.
     "setuptools<81",
+    "quests==2026.2.22",
+    "umap-learn==0.5.9.post2",   # lsp embeddings + analysis/umap unsupervised visualizations
 ]
 
 # Analysis repo, not an installable library: install the dependencies but do not

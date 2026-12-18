@@ -1,0 +1,433 @@
+element_set,sampler,latent_space,model,metric,error_ratio_to_random,SEM,matching_model_space
+all 6 elements,FPS,SOAP,SNAP,energy,0.8938,0.1498,False
+all 6 elements,FPS,SOAP,SNAP,force,1.1366,0.0761,False
+all 6 elements,FPS,SOAP,SNAP,elastic,1.1311,0.1104,False
+all 6 elements,FPS,SOAP,ChIMES,energy,0.7673,0.0856,False
+all 6 elements,FPS,SOAP,ChIMES,force,0.9217,0.0916,False
+all 6 elements,FPS,SOAP,ChIMES,elastic,1.3782,0.1848,False
+all 6 elements,FPS,SOAP,NNP,energy,0.5487,0.1053,False
+all 6 elements,FPS,SOAP,NNP,force,0.7113,0.1538,False
+all 6 elements,FPS,SOAP,NNP,elastic,1.2745,0.0487,False
+all 6 elements,FPS,SOAP,GAP,energy,1.0043,0.1203,True
+all 6 elements,FPS,SOAP,GAP,force,1.1113,0.0597,True
+all 6 elements,FPS,SOAP,GAP,elastic,1.1491,0.1909,True
+all 6 elements,FPS,ACSF,SNAP,energy,1.2029,0.1105,False
+all 6 elements,FPS,ACSF,SNAP,force,1.3239,0.2096,False
+all 6 elements,FPS,ACSF,SNAP,elastic,1.3479,0.2325,False
+all 6 elements,FPS,ACSF,ChIMES,energy,1.2681,0.1448,False
+all 6 elements,FPS,ACSF,ChIMES,force,1.0406,0.1824,False
+all 6 elements,FPS,ACSF,ChIMES,elastic,1.8281,0.3825,False
+all 6 elements,FPS,ACSF,NNP,energy,0.6201,0.1999,True
+all 6 elements,FPS,ACSF,NNP,force,0.5112,0.2835,True
+all 6 elements,FPS,ACSF,NNP,elastic,1.5283,0.1766,True
+all 6 elements,FPS,ACSF,GAP,energy,1.181,0.126,False
+all 6 elements,FPS,ACSF,GAP,force,1.2468,0.0849,False
+all 6 elements,FPS,ACSF,GAP,elastic,1.3746,0.1841,False
+all 6 elements,FPS,Bispectrum,SNAP,energy,0.87,0.1489,True
+all 6 elements,FPS,Bispectrum,SNAP,force,1.0751,0.0614,True
+all 6 elements,FPS,Bispectrum,SNAP,elastic,1.0461,0.0728,True
+all 6 elements,FPS,Bispectrum,ChIMES,energy,0.824,0.0934,False
+all 6 elements,FPS,Bispectrum,ChIMES,force,0.8767,0.063,False
+all 6 elements,FPS,Bispectrum,ChIMES,elastic,1.3817,0.2001,False
+all 6 elements,FPS,Bispectrum,NNP,energy,0.5157,0.0761,False
+all 6 elements,FPS,Bispectrum,NNP,force,0.5718,0.0694,False
+all 6 elements,FPS,Bispectrum,NNP,elastic,1.2241,0.097,False
+all 6 elements,FPS,Bispectrum,GAP,energy,0.9423,0.1103,False
+all 6 elements,FPS,Bispectrum,GAP,force,1.104,0.0488,False
+all 6 elements,FPS,Bispectrum,GAP,elastic,1.4203,0.126,False
+all 6 elements,FPS,ChIMES A-matrix,SNAP,energy,1.2714,0.0902,False
+all 6 elements,FPS,ChIMES A-matrix,SNAP,force,1.2947,0.1968,False
+all 6 elements,FPS,ChIMES A-matrix,SNAP,elastic,1.2325,0.1611,False
+all 6 elements,FPS,ChIMES A-matrix,ChIMES,energy,1.4764,0.2541,True
+all 6 elements,FPS,ChIMES A-matrix,ChIMES,force,1.0882,0.1428,True
+all 6 elements,FPS,ChIMES A-matrix,ChIMES,elastic,1.5155,0.3293,True
+all 6 elements,FPS,ChIMES A-matrix,NNP,energy,0.9118,0.2738,False
+all 6 elements,FPS,ChIMES A-matrix,NNP,force,0.8163,0.2483,False
+all 6 elements,FPS,ChIMES A-matrix,NNP,elastic,1.5638,0.1671,False
+all 6 elements,FPS,ChIMES A-matrix,GAP,energy,1.2908,0.0807,False
+all 6 elements,FPS,ChIMES A-matrix,GAP,force,1.2826,0.0837,False
+all 6 elements,FPS,ChIMES A-matrix,GAP,elastic,1.5369,0.2012,False
+all 6 elements,FPS,ChIMES fingerprint,SNAP,energy,1.0774,0.066,False
+all 6 elements,FPS,ChIMES fingerprint,SNAP,force,1.1154,0.0818,False
+all 6 elements,FPS,ChIMES fingerprint,SNAP,elastic,1.3747,0.1646,False
+all 6 elements,FPS,ChIMES fingerprint,ChIMES,energy,1.1177,0.1289,True
+all 6 elements,FPS,ChIMES fingerprint,ChIMES,force,0.7004,0.0891,True
+all 6 elements,FPS,ChIMES fingerprint,ChIMES,elastic,1.3015,0.1111,True
+all 6 elements,FPS,ChIMES fingerprint,NNP,energy,0.5166,0.116,False
+all 6 elements,FPS,ChIMES fingerprint,NNP,force,0.4237,0.1156,False
+all 6 elements,FPS,ChIMES fingerprint,NNP,elastic,1.1669,0.1493,False
+all 6 elements,FPS,ChIMES fingerprint,GAP,energy,1.4636,0.1501,False
+all 6 elements,FPS,ChIMES fingerprint,GAP,force,1.1145,0.0878,False
+all 6 elements,FPS,ChIMES fingerprint,GAP,elastic,1.5399,0.2303,False
+all 6 elements,FPS,Euler characteristic,SNAP,energy,1.0557,0.1707,False
+all 6 elements,FPS,Euler characteristic,SNAP,force,1.4573,0.1748,False
+all 6 elements,FPS,Euler characteristic,SNAP,elastic,1.1579,0.1719,False
+all 6 elements,FPS,Euler characteristic,ChIMES,energy,1.0046,0.1288,False
+all 6 elements,FPS,Euler characteristic,ChIMES,force,1.1103,0.1595,False
+all 6 elements,FPS,Euler characteristic,ChIMES,elastic,1.5406,0.3304,False
+all 6 elements,FPS,Euler characteristic,NNP,energy,0.6946,0.1844,False
+all 6 elements,FPS,Euler characteristic,NNP,force,0.7642,0.2468,False
+all 6 elements,FPS,Euler characteristic,NNP,elastic,1.2852,0.1684,False
+all 6 elements,FPS,Euler characteristic,GAP,energy,1.0185,0.1106,False
+all 6 elements,FPS,Euler characteristic,GAP,force,1.2954,0.0926,False
+all 6 elements,FPS,Euler characteristic,GAP,elastic,1.3925,0.1751,False
+all 6 elements,k-medoids,SOAP,SNAP,energy,0.682,0.121,False
+all 6 elements,k-medoids,SOAP,SNAP,force,1.0458,0.0724,False
+all 6 elements,k-medoids,SOAP,SNAP,elastic,0.8427,0.0797,False
+all 6 elements,k-medoids,SOAP,ChIMES,energy,0.6081,0.0734,False
+all 6 elements,k-medoids,SOAP,ChIMES,force,0.8355,0.0817,False
+all 6 elements,k-medoids,SOAP,ChIMES,elastic,0.9046,0.0778,False
+all 6 elements,k-medoids,SOAP,NNP,energy,0.4695,0.1312,False
+all 6 elements,k-medoids,SOAP,NNP,force,0.4998,0.1791,False
+all 6 elements,k-medoids,SOAP,NNP,elastic,0.596,0.0915,False
+all 6 elements,k-medoids,SOAP,GAP,energy,0.7937,0.0735,True
+all 6 elements,k-medoids,SOAP,GAP,force,0.9031,0.0372,True
+all 6 elements,k-medoids,SOAP,GAP,elastic,1.0223,0.0734,True
+all 6 elements,k-medoids,ACSF,SNAP,energy,0.7175,0.0659,False
+all 6 elements,k-medoids,ACSF,SNAP,force,1.0036,0.0355,False
+all 6 elements,k-medoids,ACSF,SNAP,elastic,0.9002,0.0579,False
+all 6 elements,k-medoids,ACSF,ChIMES,energy,0.6224,0.0878,False
+all 6 elements,k-medoids,ACSF,ChIMES,force,0.7499,0.0481,False
+all 6 elements,k-medoids,ACSF,ChIMES,elastic,0.9761,0.0803,False
+all 6 elements,k-medoids,ACSF,NNP,energy,0.3591,0.0541,True
+all 6 elements,k-medoids,ACSF,NNP,force,0.3295,0.0952,True
+all 6 elements,k-medoids,ACSF,NNP,elastic,0.7161,0.0898,True
+all 6 elements,k-medoids,ACSF,GAP,energy,0.8409,0.0653,False
+all 6 elements,k-medoids,ACSF,GAP,force,0.9101,0.0199,False
+all 6 elements,k-medoids,ACSF,GAP,elastic,1.1303,0.1446,False
+all 6 elements,k-medoids,Bispectrum,SNAP,energy,0.7152,0.076,True
+all 6 elements,k-medoids,Bispectrum,SNAP,force,1.0039,0.0527,True
+all 6 elements,k-medoids,Bispectrum,SNAP,elastic,0.9029,0.0597,True
+all 6 elements,k-medoids,Bispectrum,ChIMES,energy,0.6743,0.0678,False
+all 6 elements,k-medoids,Bispectrum,ChIMES,force,0.867,0.0698,False
+all 6 elements,k-medoids,Bispectrum,ChIMES,elastic,0.8929,0.105,False
+all 6 elements,k-medoids,Bispectrum,NNP,energy,0.4108,0.0672,False
+all 6 elements,k-medoids,Bispectrum,NNP,force,0.5009,0.0813,False
+all 6 elements,k-medoids,Bispectrum,NNP,elastic,0.7051,0.1255,False
+all 6 elements,k-medoids,Bispectrum,GAP,energy,0.7977,0.0604,False
+all 6 elements,k-medoids,Bispectrum,GAP,force,0.9121,0.0236,False
+all 6 elements,k-medoids,Bispectrum,GAP,elastic,1.1388,0.0868,False
+all 6 elements,k-medoids,ChIMES A-matrix,SNAP,energy,0.7904,0.0465,False
+all 6 elements,k-medoids,ChIMES A-matrix,SNAP,force,1.0403,0.0449,False
+all 6 elements,k-medoids,ChIMES A-matrix,SNAP,elastic,0.8922,0.0705,False
+all 6 elements,k-medoids,ChIMES A-matrix,ChIMES,energy,0.7649,0.0886,True
+all 6 elements,k-medoids,ChIMES A-matrix,ChIMES,force,0.8992,0.0664,True
+all 6 elements,k-medoids,ChIMES A-matrix,ChIMES,elastic,0.8946,0.061,True
+all 6 elements,k-medoids,ChIMES A-matrix,NNP,energy,0.7841,0.1189,False
+all 6 elements,k-medoids,ChIMES A-matrix,NNP,force,0.7487,0.1664,False
+all 6 elements,k-medoids,ChIMES A-matrix,NNP,elastic,0.8987,0.1457,False
+all 6 elements,k-medoids,ChIMES A-matrix,GAP,energy,0.8048,0.1064,False
+all 6 elements,k-medoids,ChIMES A-matrix,GAP,force,1.0184,0.0289,False
+all 6 elements,k-medoids,ChIMES A-matrix,GAP,elastic,1.0377,0.1017,False
+all 6 elements,k-medoids,ChIMES fingerprint,SNAP,energy,0.7457,0.0984,False
+all 6 elements,k-medoids,ChIMES fingerprint,SNAP,force,0.9961,0.0465,False
+all 6 elements,k-medoids,ChIMES fingerprint,SNAP,elastic,0.9222,0.1177,False
+all 6 elements,k-medoids,ChIMES fingerprint,ChIMES,energy,0.7602,0.0889,True
+all 6 elements,k-medoids,ChIMES fingerprint,ChIMES,force,0.7673,0.0548,True
+all 6 elements,k-medoids,ChIMES fingerprint,ChIMES,elastic,0.8493,0.0542,True
+all 6 elements,k-medoids,ChIMES fingerprint,NNP,energy,0.487,0.1241,False
+all 6 elements,k-medoids,ChIMES fingerprint,NNP,force,0.5617,0.0665,False
+all 6 elements,k-medoids,ChIMES fingerprint,NNP,elastic,0.9293,0.2557,False
+all 6 elements,k-medoids,ChIMES fingerprint,GAP,energy,0.894,0.1131,False
+all 6 elements,k-medoids,ChIMES fingerprint,GAP,force,0.9419,0.0409,False
+all 6 elements,k-medoids,ChIMES fingerprint,GAP,elastic,1.0675,0.135,False
+all 6 elements,k-medoids,Euler characteristic,SNAP,energy,0.6617,0.1101,False
+all 6 elements,k-medoids,Euler characteristic,SNAP,force,1.0937,0.0657,False
+all 6 elements,k-medoids,Euler characteristic,SNAP,elastic,0.9061,0.1049,False
+all 6 elements,k-medoids,Euler characteristic,ChIMES,energy,0.5813,0.0722,False
+all 6 elements,k-medoids,Euler characteristic,ChIMES,force,0.8658,0.0958,False
+all 6 elements,k-medoids,Euler characteristic,ChIMES,elastic,0.9776,0.0902,False
+all 6 elements,k-medoids,Euler characteristic,NNP,energy,0.5016,0.0972,False
+all 6 elements,k-medoids,Euler characteristic,NNP,force,0.6982,0.096,False
+all 6 elements,k-medoids,Euler characteristic,NNP,elastic,0.835,0.0923,False
+all 6 elements,k-medoids,Euler characteristic,GAP,energy,0.7651,0.0783,False
+all 6 elements,k-medoids,Euler characteristic,GAP,force,1.0178,0.0348,False
+all 6 elements,k-medoids,Euler characteristic,GAP,elastic,1.049,0.1164,False
+all 6 elements,Leverage,SOAP,SNAP,energy,1.3882,0.2424,False
+all 6 elements,Leverage,SOAP,SNAP,force,1.4456,0.1922,False
+all 6 elements,Leverage,SOAP,SNAP,elastic,1.3027,0.1313,False
+all 6 elements,Leverage,SOAP,ChIMES,energy,1.4866,0.2174,False
+all 6 elements,Leverage,SOAP,ChIMES,force,1.2651,0.2088,False
+all 6 elements,Leverage,SOAP,ChIMES,elastic,1.6879,0.3019,False
+all 6 elements,Leverage,SOAP,NNP,energy,1.0513,0.2324,False
+all 6 elements,Leverage,SOAP,NNP,force,1.2166,0.3031,False
+all 6 elements,Leverage,SOAP,NNP,elastic,1.3663,0.0679,False
+all 6 elements,Leverage,SOAP,GAP,energy,1.4294,0.1541,True
+all 6 elements,Leverage,SOAP,GAP,force,1.2915,0.1026,True
+all 6 elements,Leverage,SOAP,GAP,elastic,1.4294,0.2063,True
+all 6 elements,Leverage,ACSF,SNAP,energy,1.1983,0.0355,False
+all 6 elements,Leverage,ACSF,SNAP,force,1.0924,0.0505,False
+all 6 elements,Leverage,ACSF,SNAP,elastic,1.499,0.2451,False
+all 6 elements,Leverage,ACSF,ChIMES,energy,1.2914,0.1127,False
+all 6 elements,Leverage,ACSF,ChIMES,force,0.814,0.0427,False
+all 6 elements,Leverage,ACSF,ChIMES,elastic,1.5676,0.2486,False
+all 6 elements,Leverage,ACSF,NNP,energy,0.5717,0.1324,True
+all 6 elements,Leverage,ACSF,NNP,force,0.3757,0.1503,True
+all 6 elements,Leverage,ACSF,NNP,elastic,1.1554,0.1149,True
+all 6 elements,Leverage,ACSF,GAP,energy,1.4918,0.089,False
+all 6 elements,Leverage,ACSF,GAP,force,1.1287,0.0305,False
+all 6 elements,Leverage,ACSF,GAP,elastic,1.5257,0.1855,False
+all 6 elements,Leverage,Bispectrum,SNAP,energy,1.2534,0.1155,True
+all 6 elements,Leverage,Bispectrum,SNAP,force,1.1535,0.0609,True
+all 6 elements,Leverage,Bispectrum,SNAP,elastic,1.4813,0.2449,True
+all 6 elements,Leverage,Bispectrum,ChIMES,energy,1.4028,0.1865,False
+all 6 elements,Leverage,Bispectrum,ChIMES,force,0.9397,0.1104,False
+all 6 elements,Leverage,Bispectrum,ChIMES,elastic,1.5913,0.246,False
+all 6 elements,Leverage,Bispectrum,NNP,energy,0.9447,0.0961,False
+all 6 elements,Leverage,Bispectrum,NNP,force,0.8864,0.1605,False
+all 6 elements,Leverage,Bispectrum,NNP,elastic,1.1017,0.1026,False
+all 6 elements,Leverage,Bispectrum,GAP,energy,1.4245,0.1927,False
+all 6 elements,Leverage,Bispectrum,GAP,force,1.1618,0.0466,False
+all 6 elements,Leverage,Bispectrum,GAP,elastic,1.312,0.1945,False
+all 6 elements,Leverage,ChIMES A-matrix,SNAP,energy,1.473,0.2482,False
+all 6 elements,Leverage,ChIMES A-matrix,SNAP,force,1.255,0.2786,False
+all 6 elements,Leverage,ChIMES A-matrix,SNAP,elastic,1.4422,0.362,False
+all 6 elements,Leverage,ChIMES A-matrix,ChIMES,energy,1.6639,0.4611,True
+all 6 elements,Leverage,ChIMES A-matrix,ChIMES,force,1.0177,0.204,True
+all 6 elements,Leverage,ChIMES A-matrix,ChIMES,elastic,1.6978,0.5078,True
+all 6 elements,Leverage,ChIMES A-matrix,NNP,energy,1.3383,0.394,False
+all 6 elements,Leverage,ChIMES A-matrix,NNP,force,1.0633,0.3763,False
+all 6 elements,Leverage,ChIMES A-matrix,NNP,elastic,1.7852,0.3896,False
+all 6 elements,Leverage,ChIMES A-matrix,GAP,energy,1.6049,0.1913,False
+all 6 elements,Leverage,ChIMES A-matrix,GAP,force,1.2894,0.1722,False
+all 6 elements,Leverage,ChIMES A-matrix,GAP,elastic,1.5376,0.2893,False
+all 6 elements,Leverage,ChIMES fingerprint,SNAP,energy,1.4782,0.1977,False
+all 6 elements,Leverage,ChIMES fingerprint,SNAP,force,1.3754,0.1857,False
+all 6 elements,Leverage,ChIMES fingerprint,SNAP,elastic,1.5201,0.2756,False
+all 6 elements,Leverage,ChIMES fingerprint,ChIMES,energy,2.1416,0.5447,True
+all 6 elements,Leverage,ChIMES fingerprint,ChIMES,force,1.2485,0.1935,True
+all 6 elements,Leverage,ChIMES fingerprint,ChIMES,elastic,1.795,0.4531,True
+all 6 elements,Leverage,ChIMES fingerprint,NNP,energy,1.3878,0.5549,False
+all 6 elements,Leverage,ChIMES fingerprint,NNP,force,1.0939,0.4201,False
+all 6 elements,Leverage,ChIMES fingerprint,NNP,elastic,2.1872,0.6036,False
+all 6 elements,Leverage,ChIMES fingerprint,GAP,energy,1.8354,0.156,False
+all 6 elements,Leverage,ChIMES fingerprint,GAP,force,1.4594,0.1353,False
+all 6 elements,Leverage,ChIMES fingerprint,GAP,elastic,1.5325,0.189,False
+all 6 elements,Leverage,Euler characteristic,SNAP,energy,1.2519,0.1699,False
+all 6 elements,Leverage,Euler characteristic,SNAP,force,1.3291,0.1734,False
+all 6 elements,Leverage,Euler characteristic,SNAP,elastic,1.2965,0.1799,False
+all 6 elements,Leverage,Euler characteristic,ChIMES,energy,1.2198,0.1808,False
+all 6 elements,Leverage,Euler characteristic,ChIMES,force,1.0927,0.121,False
+all 6 elements,Leverage,Euler characteristic,ChIMES,elastic,1.5889,0.2321,False
+all 6 elements,Leverage,Euler characteristic,NNP,energy,0.8088,0.174,False
+all 6 elements,Leverage,Euler characteristic,NNP,force,0.8655,0.1913,False
+all 6 elements,Leverage,Euler characteristic,NNP,elastic,1.1697,0.1305,False
+all 6 elements,Leverage,Euler characteristic,GAP,energy,1.2842,0.1777,False
+all 6 elements,Leverage,Euler characteristic,GAP,force,1.2195,0.0674,False
+all 6 elements,Leverage,Euler characteristic,GAP,elastic,1.4682,0.1593,False
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,SOAP,SNAP,energy,0.8072,0.1883,False
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,SOAP,SNAP,force,1.0744,0.0764,False
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,SOAP,SNAP,elastic,1.2041,0.1641,False
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,SOAP,ChIMES,energy,0.671,0.076,False
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,SOAP,ChIMES,force,0.8906,0.134,False
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,SOAP,ChIMES,elastic,1.5309,0.1276,False
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,SOAP,NNP,energy,0.5616,0.1624,False
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,SOAP,NNP,force,0.7237,0.2348,False
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,SOAP,NNP,elastic,1.2928,0.0544,False
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,SOAP,GAP,energy,0.899,0.136,True
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,SOAP,GAP,force,1.0447,0.0422,True
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,SOAP,GAP,elastic,1.2768,0.3071,True
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,ACSF,SNAP,energy,1.0765,0.0929,False
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,ACSF,SNAP,force,1.4326,0.3396,False
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,ACSF,SNAP,elastic,1.5867,0.338,False
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,ACSF,ChIMES,energy,1.2475,0.2166,False
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,ACSF,ChIMES,force,1.2116,0.2523,False
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,ACSF,ChIMES,elastic,2.1726,0.6129,False
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,ACSF,NNP,energy,0.9635,0.2444,True
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,ACSF,NNP,force,1.1985,0.2476,True
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,ACSF,NNP,elastic,1.7842,0.1729,True
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,ACSF,GAP,energy,1.0784,0.1106,False
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,ACSF,GAP,force,1.3184,0.1212,False
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,ACSF,GAP,elastic,1.5602,0.2137,False
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,Bispectrum,SNAP,energy,0.74,0.1426,True
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,Bispectrum,SNAP,force,1.0113,0.0504,True
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,Bispectrum,SNAP,elastic,1.1028,0.0847,True
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,Bispectrum,ChIMES,energy,0.7359,0.0976,False
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,Bispectrum,ChIMES,force,0.8249,0.0784,False
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,Bispectrum,ChIMES,elastic,1.3735,0.0854,False
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,Bispectrum,NNP,energy,0.5516,0.0829,False
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,Bispectrum,NNP,force,0.5951,0.0641,False
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,Bispectrum,NNP,elastic,1.3145,0.0842,False
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,Bispectrum,GAP,energy,0.8435,0.1199,False
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,Bispectrum,GAP,force,1.0424,0.0074,False
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,Bispectrum,GAP,elastic,1.5248,0.1725,False
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,ChIMES A-matrix,SNAP,energy,1.338,0.1236,False
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,ChIMES A-matrix,SNAP,force,1.4137,0.3141,False
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,ChIMES A-matrix,SNAP,elastic,1.3932,0.2265,False
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,ChIMES A-matrix,ChIMES,energy,1.7283,0.3775,True
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,ChIMES A-matrix,ChIMES,force,1.1589,0.228,True
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,ChIMES A-matrix,ChIMES,elastic,1.6694,0.4638,True
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,ChIMES A-matrix,NNP,energy,1.4326,0.2089,False
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,ChIMES A-matrix,NNP,force,1.2428,0.2642,False
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,ChIMES A-matrix,NNP,elastic,1.651,0.1651,False
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,ChIMES A-matrix,GAP,energy,1.2899,0.1269,False
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,ChIMES A-matrix,GAP,force,1.3138,0.1144,False
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,ChIMES A-matrix,GAP,elastic,1.6307,0.2781,False
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,ChIMES fingerprint,SNAP,energy,1.1263,0.0969,False
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,ChIMES fingerprint,SNAP,force,1.0383,0.0594,False
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,ChIMES fingerprint,SNAP,elastic,1.4876,0.2164,False
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,ChIMES fingerprint,ChIMES,energy,1.1217,0.1877,True
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,ChIMES fingerprint,ChIMES,force,0.6012,0.0607,True
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,ChIMES fingerprint,ChIMES,elastic,1.2869,0.1467,True
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,ChIMES fingerprint,NNP,energy,0.7164,0.0926,False
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,ChIMES fingerprint,NNP,force,0.5695,0.0931,False
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,ChIMES fingerprint,NNP,elastic,1.3246,0.2087,False
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,ChIMES fingerprint,GAP,energy,1.3263,0.0819,False
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,ChIMES fingerprint,GAP,force,0.9978,0.057,False
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,ChIMES fingerprint,GAP,elastic,1.7705,0.3201,False
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,Euler characteristic,SNAP,energy,1.0649,0.2551,False
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,Euler characteristic,SNAP,force,1.4205,0.2245,False
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,Euler characteristic,SNAP,elastic,1.3056,0.2623,False
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,Euler characteristic,ChIMES,energy,1.0726,0.2036,False
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,Euler characteristic,ChIMES,force,1.1386,0.257,False
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,Euler characteristic,ChIMES,elastic,1.912,0.4509,False
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,Euler characteristic,NNP,energy,0.7807,0.2698,False
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,Euler characteristic,NNP,force,1.0579,0.3208,False
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,Euler characteristic,NNP,elastic,1.5117,0.1941,False
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,Euler characteristic,GAP,energy,0.8891,0.093,False
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,Euler characteristic,GAP,force,1.284,0.1215,False
+"Ni, Cu, Mo, Si (no Li, Ge)",FPS,Euler characteristic,GAP,elastic,1.5564,0.2557,False
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,SOAP,SNAP,energy,0.5646,0.1169,False
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,SOAP,SNAP,force,0.9724,0.0375,False
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,SOAP,SNAP,elastic,0.8815,0.115,False
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,SOAP,ChIMES,energy,0.5389,0.0725,False
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,SOAP,ChIMES,force,0.7843,0.1075,False
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,SOAP,ChIMES,elastic,0.9153,0.1225,False
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,SOAP,NNP,energy,0.4986,0.0388,False
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,SOAP,NNP,force,0.5007,0.0637,False
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,SOAP,NNP,elastic,0.5339,0.1071,False
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,SOAP,GAP,energy,0.7788,0.1054,True
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,SOAP,GAP,force,0.8562,0.0298,True
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,SOAP,GAP,elastic,1.0591,0.1043,True
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,ACSF,SNAP,energy,0.6645,0.066,False
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,ACSF,SNAP,force,0.9684,0.0355,False
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,ACSF,SNAP,elastic,0.9141,0.0907,False
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,ACSF,ChIMES,energy,0.5957,0.0999,False
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,ACSF,ChIMES,force,0.7459,0.0286,False
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,ACSF,ChIMES,elastic,0.9864,0.1278,False
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,ACSF,NNP,energy,0.4317,0.0618,True
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,ACSF,NNP,force,0.5001,0.0809,True
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,ACSF,NNP,elastic,0.7105,0.1245,True
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,ACSF,GAP,energy,0.7967,0.0651,False
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,ACSF,GAP,force,0.8893,0.0198,False
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,ACSF,GAP,elastic,1.2731,0.2074,False
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,Bispectrum,SNAP,energy,0.6455,0.0835,True
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,Bispectrum,SNAP,force,0.9435,0.0226,True
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,Bispectrum,SNAP,elastic,0.9521,0.0604,True
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,Bispectrum,ChIMES,energy,0.6136,0.0463,False
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,Bispectrum,ChIMES,force,0.8539,0.1009,False
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,Bispectrum,ChIMES,elastic,0.918,0.1685,False
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,Bispectrum,NNP,energy,0.4265,0.0963,False
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,Bispectrum,NNP,force,0.5126,0.0963,False
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,Bispectrum,NNP,elastic,0.6679,0.1841,False
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,Bispectrum,GAP,energy,0.788,0.078,False
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,Bispectrum,GAP,force,0.8853,0.0186,False
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,Bispectrum,GAP,elastic,1.2601,0.0809,False
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,ChIMES A-matrix,SNAP,energy,0.8039,0.0589,False
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,ChIMES A-matrix,SNAP,force,1.0155,0.0583,False
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,ChIMES A-matrix,SNAP,elastic,0.9419,0.0086,False
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,ChIMES A-matrix,ChIMES,energy,0.8032,0.1098,True
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,ChIMES A-matrix,ChIMES,force,0.9422,0.0661,True
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,ChIMES A-matrix,ChIMES,elastic,0.8799,0.0881,True
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,ChIMES A-matrix,NNP,energy,0.8112,0.189,False
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,ChIMES A-matrix,NNP,force,0.9686,0.2288,False
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,ChIMES A-matrix,NNP,elastic,0.8642,0.2163,False
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,ChIMES A-matrix,GAP,energy,0.8184,0.1673,False
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,ChIMES A-matrix,GAP,force,1.0232,0.0454,False
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,ChIMES A-matrix,GAP,elastic,1.1157,0.1462,False
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,ChIMES fingerprint,SNAP,energy,0.7243,0.1472,False
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,ChIMES fingerprint,SNAP,force,1.0095,0.0462,False
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,ChIMES fingerprint,SNAP,elastic,0.92,0.1827,False
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,ChIMES fingerprint,ChIMES,energy,0.7494,0.1199,True
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,ChIMES fingerprint,ChIMES,force,0.7139,0.0421,True
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,ChIMES fingerprint,ChIMES,elastic,0.8546,0.0854,True
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,ChIMES fingerprint,NNP,energy,0.5674,0.2082,False
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,ChIMES fingerprint,NNP,force,0.5917,0.0968,False
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,ChIMES fingerprint,NNP,elastic,1.0049,0.4157,False
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,ChIMES fingerprint,GAP,energy,0.8778,0.1561,False
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,ChIMES fingerprint,GAP,force,0.8979,0.0437,False
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,ChIMES fingerprint,GAP,elastic,1.1076,0.1792,False
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,Euler characteristic,SNAP,energy,0.6016,0.1475,False
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,Euler characteristic,SNAP,force,1.0362,0.0783,False
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,Euler characteristic,SNAP,elastic,0.9757,0.1465,False
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,Euler characteristic,ChIMES,energy,0.5064,0.0515,False
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,Euler characteristic,ChIMES,force,0.8692,0.1315,False
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,Euler characteristic,ChIMES,elastic,0.9373,0.1309,False
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,Euler characteristic,NNP,energy,0.4341,0.1157,False
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,Euler characteristic,NNP,force,0.6812,0.1389,False
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,Euler characteristic,NNP,elastic,0.7926,0.1297,False
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,Euler characteristic,GAP,energy,0.7057,0.0834,False
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,Euler characteristic,GAP,force,1.0062,0.0531,False
+"Ni, Cu, Mo, Si (no Li, Ge)",k-medoids,Euler characteristic,GAP,elastic,1.1035,0.1795,False
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,SOAP,SNAP,energy,1.1827,0.1671,False
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,SOAP,SNAP,force,1.3195,0.0433,False
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,SOAP,SNAP,elastic,1.4938,0.1193,False
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,SOAP,ChIMES,energy,1.3014,0.1052,False
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,SOAP,ChIMES,force,1.1267,0.1827,False
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,SOAP,ChIMES,elastic,1.8636,0.3874,False
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,SOAP,NNP,energy,0.846,0.1669,False
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,SOAP,NNP,force,1.0185,0.3261,False
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,SOAP,NNP,elastic,1.3281,0.0974,False
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,SOAP,GAP,energy,1.3047,0.1819,True
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,SOAP,GAP,force,1.2376,0.1004,True
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,SOAP,GAP,elastic,1.6436,0.2963,True
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,ACSF,SNAP,energy,1.2367,0.0349,False
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,ACSF,SNAP,force,1.1151,0.0582,False
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,ACSF,SNAP,elastic,1.8445,0.2829,False
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,ACSF,ChIMES,energy,1.3885,0.16,False
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,ACSF,ChIMES,force,0.8195,0.0491,False
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,ACSF,ChIMES,elastic,1.8917,0.3132,False
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,ACSF,NNP,energy,0.8104,0.0533,True
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,ACSF,NNP,force,0.6924,0.1077,True
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,ACSF,NNP,elastic,1.3346,0.0696,True
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,ACSF,GAP,energy,1.4756,0.0442,False
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,ACSF,GAP,force,1.1497,0.0189,False
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,ACSF,GAP,elastic,1.7741,0.2007,False
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,Bispectrum,SNAP,energy,1.3098,0.1013,True
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,Bispectrum,SNAP,force,1.1341,0.0779,True
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,Bispectrum,SNAP,elastic,1.7821,0.3113,True
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,Bispectrum,ChIMES,energy,1.6573,0.2042,False
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,Bispectrum,ChIMES,force,0.9143,0.1607,False
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,Bispectrum,ChIMES,elastic,1.7539,0.3524,False
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,Bispectrum,NNP,energy,0.9479,0.0778,False
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,Bispectrum,NNP,force,0.8405,0.1712,False
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,Bispectrum,NNP,elastic,1.25,0.0863,False
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,Bispectrum,GAP,energy,1.6674,0.2392,False
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,Bispectrum,GAP,force,1.1501,0.0656,False
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,Bispectrum,GAP,elastic,1.5121,0.2633,False
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,ChIMES A-matrix,SNAP,energy,1.5976,0.4035,False
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,ChIMES A-matrix,SNAP,force,1.3758,0.4661,False
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,ChIMES A-matrix,SNAP,elastic,1.7507,0.606,False
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,ChIMES A-matrix,ChIMES,energy,2.0164,0.7927,True
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,ChIMES A-matrix,ChIMES,force,1.0791,0.3296,True
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,ChIMES A-matrix,ChIMES,elastic,2.0832,0.874,True
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,ChIMES A-matrix,NNP,energy,1.5196,0.61,False
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,ChIMES A-matrix,NNP,force,1.2078,0.5084,False
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,ChIMES A-matrix,NNP,elastic,1.9716,0.6382,False
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,ChIMES A-matrix,GAP,energy,1.7729,0.2837,False
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,ChIMES A-matrix,GAP,force,1.3638,0.2764,False
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,ChIMES A-matrix,GAP,elastic,1.8569,0.4029,False
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,ChIMES fingerprint,SNAP,energy,1.5362,0.2093,False
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,ChIMES fingerprint,SNAP,force,1.373,0.2788,False
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,ChIMES fingerprint,SNAP,elastic,1.6594,0.4323,False
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,ChIMES fingerprint,ChIMES,energy,2.0423,0.5566,True
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,ChIMES fingerprint,ChIMES,force,1.1928,0.2616,True
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,ChIMES fingerprint,ChIMES,elastic,1.8289,0.5539,True
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,ChIMES fingerprint,NNP,energy,1.9958,0.695,False
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,ChIMES fingerprint,NNP,force,1.4826,0.6046,False
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,ChIMES fingerprint,NNP,elastic,2.2984,0.5317,False
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,ChIMES fingerprint,GAP,energy,1.7143,0.1555,False
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,ChIMES fingerprint,GAP,force,1.4449,0.184,False
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,ChIMES fingerprint,GAP,elastic,1.7589,0.2395,False
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,Euler characteristic,SNAP,energy,1.1199,0.193,False
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,Euler characteristic,SNAP,force,1.2136,0.1005,False
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,Euler characteristic,SNAP,elastic,1.538,0.2083,False
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,Euler characteristic,ChIMES,energy,1.0408,0.1764,False
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,Euler characteristic,ChIMES,force,0.9991,0.1113,False
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,Euler characteristic,ChIMES,elastic,1.8011,0.1791,False
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,Euler characteristic,NNP,energy,0.6841,0.1818,False
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,Euler characteristic,NNP,force,0.8456,0.1889,False
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,Euler characteristic,NNP,elastic,1.1608,0.1922,False
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,Euler characteristic,GAP,energy,1.1867,0.2288,False
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,Euler characteristic,GAP,force,1.1827,0.0748,False
+"Ni, Cu, Mo, Si (no Li, Ge)",Leverage,Euler characteristic,GAP,elastic,1.6593,0.177,False
