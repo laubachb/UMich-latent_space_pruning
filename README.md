@@ -1,49 +1,116 @@
-# Descriptor-Induced Sampling Bias in MLIPs
+# Representative Sampling Outperforms Diversity-Seeking Sampling for Pruning Small Single-Element MLIP Training Sets
 
-How the latent space of an atomistic descriptor shapes the training sets that
-subsampling selects from a fixed pool of DFT frames, and how that propagates into
-the fitted potentials. The same analysis runs on the six single-element benchmark
-datasets of the cost-and-performance assessment of Zuo et al.
-(*J. Phys. Chem. A* **124**, 731 (2020); Ni, Cu, Li, Mo, Si, Ge), each with the
-hyperparameters of that paper's expert-optimised models.
+Code and data for the manuscript by B. Sundberg, B. R. Laubach, S. A. Almohri and R. K. Lindsey
+(University of Michigan). The study asks two questions about pruning the training set of a
+machine-learned interatomic potential (MLIP) by sampling in a latent space:
 
-**Latent spaces** (one per MLIP family)
+1. Which sampler gives the most accurate models, representative (k-medoids) or diversity-seeking
+   (farthest-point sampling, leverage sampling)?
+2. Does selecting frames in the model's own descriptor space (the *matched* latent space) make the
+   model more accurate?
 
-| id | descriptor | model | structure-level vector |
+The six single-element benchmark datasets of Zuo et al. (*J. Phys. Chem. A* **124**, 731 (2020);
+Ni, Cu, Li, Mo, Si, Ge) are used with their original training/test splits. Every subset is fit
+with four MLIPs (GAP, NNP, SNAP, ChIMES) at the hyperparameters tuned on the full training set,
+so the training frames are the only thing that changes between fits.
+
+## Findings and where they come from
+
+| Result | Manuscript | Script / data |
+|---|---|---|
+| FPS and leverage sampling select against low-temperature frames (2 % of FPS subsets of Si at 5 % retention vs 17 % of the training set); the classes selected also depend on the latent space | Fig. 2, Figs. S7–S18 | `rev15_figures.py composition distances histogram` |
+| k-medoids beats random selection in 59 of 72 model × latent space × metric combinations (FPS 20, leverage 8); FPS and leverage raise the elastic-constant error everywhere | Fig. 3, Figs. S19–S24 | `rev15_figures.py heatmap` |
+| The matched latent space is more than 25 % better than every other space in only 3 of 36 combinations, all NNP with ACSF and driven by Li and Ge (near-zero symmetry functions) | Fig. 3 | `relative_to_random.csv`, `nnp_sf_near_zero.csv`, `nnp_sf_check_Li.csv` |
+| The frame mean fill distance tracks model error in all six latent spaces (pooled Spearman ρ = 0.76–0.81 for energy and elastic constants) | Fig. 4, Figs. S38–S42, Table S4 | `rev15_figures.py fill_grid`, `frame_fill_rho.py` |
+| k-medoids subsets are within 1–29 % of the smallest mean fill distance possible at 1–25 % retention | Fig. 5, Section S6.1 | `rev15_figures.py fill_retention`, `optimal_fill.py` |
+| Errors of all samplers approach the full-set errors well before 100 % retention | Figs. S25–S37 | `rev15_figures.py retention_abs retention_rel` |
+
+## Study design
+
+**Latent spaces used in the manuscript** (features standardized to zero mean and unit variance
+before selection):
+
+| id | descriptor | matched model | frame vector |
 |---|---|---|---|
-| `soap` | SOAP power spectrum (dscribe) | GAP | mean + std over atoms |
-| `behler` | Behler–Parrinello G2 + G4 symmetry functions | NNP | mean + std over atoms |
-| `bispectrum` | bispectrum coefficients (maml + LAMMPS `sna/atom`) | SNAP | mean + std over atoms |
-| `mtp` | moment-tensor basis functions (level 16–24, MLIP-2 contraction tables) | MTP | mean + std over atoms |
-| `chimes` | ChIMES A-matrix energy row / N (per-atom cluster-polynomial sums) | ChIMES | per-atom mean (= design row / N) |
-| `chimes_fingerprint` | full-frame ChIMES cluster-graph fingerprint, α = 1 (Laubach et al.) | ChIMES | 3 × 100-bin histograms, no atomic averaging |
-| `euler` | Euler characteristic curve of the periodic Rips filtration (0–6 Å, 64 radii) | — (topological reference) | chi(r)/N, no atomic averaging |
-| `<id>_mean` | per-atom **mean** only of any atom-centred descriptor above | | design row / N, the aggregation a linear / average-kernel model sees |
+| `soap_mean` | SOAP power spectrum (dscribe) | GAP | per-atom mean |
+| `behler_mean` | Behler–Parrinello radial + angular symmetry functions (ACSF) | NNP | per-atom mean |
+| `bispectrum_mean` | bispectrum components (LAMMPS `sna/atom`) | SNAP | per-atom mean |
+| `chimes` | ChIMES A-matrix energy row / N | ChIMES | per-atom mean |
+| `chimes_fingerprint` | ChIMES cluster-graph fingerprint, α = 1 (Laubach et al.) | ChIMES | full frame, 3 × 100-bin histograms |
+| `euler` | Euler characteristic curve χ(r)/N of the Rips filtration (0–6 Å, 64 radii) | none | full frame |
 
-**Convention used in the manuscript: the atom-centred spaces enter as their
-per-atom mean** (`soap_mean`, `behler_mean`, `bispectrum_mean`, `mtp_mean`;
-export tags `<ds>_mean[_<sampler>]`). The mean + std concatenation of the original
-Si study is kept as a sensitivity variant: its std block adds a descriptor-independent
-heterogeneity axis that inflates FPS surface enrichment by ~25 % (4.9× vs 3.9× at
-≤ 10 % retention, averaged over Si/Ge/Li/Mo) while retaining no more information
-(QUESTS D at 5 %: 0.69 vs 0.70); the 10 % cuts of the two variants overlap by only 30–70 %.
+The pipeline also computes spaces that the manuscript does not use: the mean + std concatenation of
+each atom-centred descriptor (`soap`, `behler`, `bispectrum`, the original Si study) and the
+moment-tensor basis (`mtp`, `mtp_mean`).
 
-**Samplers** (applied identically in every latent space, 25 replicate seeds × 18
-retentions 1–9 %, 10–90 %): `fps` farthest point sampling (extreme-seeking, nested
-cuts), `kmedoids` k-means medoids (density-representative), `leverage` randomized
-CUR by statistical leverage (subspace-spanning), and the descriptor-free `random`
+**Samplers**, applied identically in every latent space: `fps` (farthest-point sampling,
+nested cuts), `kmedoids` (k-means with the frame nearest each centroid kept), `leverage`
+(sampling by statistical leverage in the 90 % variance subspace) and the descriptor-free `random`
 baseline.
 
-**Analyses**: category composition of the cuts vs retention; QUESTS information
-(diversity, coverage, entropy) of every cut in one descriptor-agnostic atomic
-space; category-resolved distance distributions and their Spearman correlation
-with selection enrichment; UMAP/PCA embeddings; effective dimensionality;
-cross-space comparison (distance-rank agreement and 10-NN overlap between spaces,
-overlap of the selected cuts vs retention: `fig_crossspace`); label-space coverage
-(W1/σ of energy per atom, force magnitudes and mean normal stress of every cut
-against the full set: `fig_label_coverage`).
+**Subsets.** Composition analyses use 25 replicates at 1–9 % and 10–90 % retention
+(`results/<ds>/selection/`). Model fits use the first 10 of the replicates in
+`results/<ds>/selection_export/` at 1, 2, 5, 10, 25, 50 and 75 % retention:
+6 elements × 19 selection methods × 7 retentions × 10 replicates ≈ 8,000 subsets and about
+32,000 fitted models. Fitting is described in [`models/README.md`](models/README.md).
 
----
+**Metrics.** Test energy MAE (meV/atom), test force MAE (eV/Å) and the elastic-constant error
+(mean of |ΔC11|, |ΔC12|, |ΔC44| relative to DFT, clamped ions). Errors are reported relative to
+random selection: median over replicates divided by the random median at the same retention,
+averaged as geometric means over 1–25 % retention.
+
+**Mean fill distance.** For a subset S, the mean over all training frames of the distance to the
+nearest frame in S, in the standardized frame vectors of one latent space, divided by the mean
+pairwise frame distance in that space. It is computed in all six spaces for every fitted subset
+(`analysis/exploratory_predictors/frame_fill.py`, `frame_scales.py`). The smallest value possible
+at each subset size is the optimum of the discrete k-median problem, solved exactly with HiGHS
+(`analysis/fill_optimal/optimal_fill.py`).
+
+## Reproducing the manuscript figures and tables
+
+Inputs are the exported results tables in `analysis/rev12_work/export/export_v2/csv/`
+(`subset_results.csv` holds every fitted model; `relative_to_random.csv`, `composition.csv`,
+`class_distances.csv`, `distance_histograms.csv`, `fullset_models.csv`, `hyperparameters.csv`,
+`dft_elastic_refs.csv`, NNP symmetry-function checks) and the frame fill-distance tables in
+`analysis/exploratory_predictors/out/`.
+
+```bash
+CSV=analysis/rev12_work/export/export_v2/csv
+FILL=analysis/exploratory_predictors/out/frame_fill_per_cut.csv
+
+# all main and SI figures at printed size (JCIM text width), PDFs in figures/rev15/{main,si}
+.venv/bin/python plotting/rev15_figures.py $CSV $FILL figures/rev15
+#   or a subset: ... figures/rev15 heatmap composition retention_abs retention_rel distances
+#                                   histogram umap fill_grid fill_retention
+.venv/bin/python plotting/fig_overview.py --width 6.98 figures/rev15/main    # Figure 1
+
+# Table S4 (Spearman correlations of fill distance and error)
+.venv/bin/python analysis/exploratory_predictors/frame_fill_rho.py $CSV \
+    analysis/exploratory_predictors/out/frame_fill_rho_table.csv
+
+# regenerating the fill-distance inputs (needs the descriptor caches in results/<ds>/descriptors/)
+.venv/bin/python analysis/exploratory_predictors/frame_fill.py $CSV analysis/exploratory_predictors/out
+.venv/bin/python analysis/exploratory_predictors/frame_scales.py analysis/exploratory_predictors/out/frame_fill_scales.csv
+.venv/bin/python analysis/fill_optimal/optimal_fill.py --curve analysis/fill_optimal/optimal_fill_curve.csv
+```
+
+| Manuscript item | Output file | `rev15_figures.py` name |
+|---|---|---|
+| Fig. 1 overview | `fig_overview.pdf` | `plotting/fig_overview.py` |
+| Fig. 2 composition (Si); Figs. S7–S11 | `fig_composition_Si.pdf`, `fig_si_composition_<El>.pdf` | `composition` |
+| Fig. 3 error relative to random; Figs. S19–S24 | `fig_relative_error.pdf`, `fig_si_relative_error_<El>.pdf` | `heatmap` |
+| Fig. 4 error vs fill distance (Si); Figs. S38–S42 | `fig_mean_fill_distance_Si.pdf`, `fig_si_mean_fill_distance_<El>.pdf` | `fill_grid` |
+| Fig. 5 fill distance vs retention | `fig_fill_vs_retention.pdf` | `fill_retention` |
+| Figs. S1–S6 UMAP of each latent space | `fig_si_umap_<El>.pdf` | `umap` |
+| Fig. S12 distance histograms (Si); Figs. S13–S18 class distances | `fig_si_distance_histogram_Si.pdf`, `fig_si_distances_<El>.pdf` | `histogram`, `distances` |
+| Figs. S25–S30 absolute error vs retention | `fig_si_retention_absolute_<El>.pdf` | `retention_abs` |
+| Figs. S31–S37 error relative to random vs retention | `fig_si_retention_relative[_<El>].pdf` | `retention_rel` |
+| Table S1 hyperparameters; Table S3 full-set accuracy | from `hyperparameters.csv`, `fullset_models.csv` | |
+| Table S2 ChIMES hyperparameters | from `external/chimes/<El>/params.txt` | |
+| Table S4 Spearman correlations | `frame_fill_rho_table.csv` | `frame_fill_rho.py` |
+
+The UMAP figures read the descriptor caches (`results/<ds>/descriptors/*.npy`, untracked) and use
+n_neighbors = 15, min_dist = 0.1, random_state = 0 on the standardized descriptors.
 
 ## Repository layout
 
@@ -60,20 +127,32 @@ scripts/                  run_pipeline.py (+ run_dataset.sbatch, rerun_analysis.
                           fetch_mlearn_data.py, summarize.py, export_cuts.py,
                           export_training_subsets.py (+ export_subsets.sbatch), verify_subsets_archive.py,
                           build_results_page.py / artifact_data.py (results web page)
-plotting/                 gnuplot figure scripts (parametric in the dataset) + make_figures.sh
+plotting/                 rev15_figures.py (all manuscript and SI figures), fig_overview.py (Fig. 1),
+                          earlier per-figure scripts, gnuplot pipeline figures + make_figures.sh
+analysis/
+  rev12_work/export/export_v2/csv/   exported model results and analysis tables (manuscript inputs)
+  exploratory_predictors/            frame mean fill distance, distance scales, Table S4 (frame_fill_rho.py)
+  fill_optimal/                      exact minimum mean fill distance (k-median MILP)
+  umap/                              unsupervised UMAP study of the Si latent spaces (see below)
 tests/                    test_legacy_si.py (exact reproduction of the original Si study),
                           test_quests_frame_kernel.py (fast QUESTS scoring vs direct evaluation)
-models/                   notes for the downstream potential fits
-analysis/                 unsupervised UMAP study of the Si latent spaces (see below)
+models/                   notes on the potential fits
 external/                 UNTRACKED inputs: mlearn/<El>/training.json, chimes/<El>/{A.txt,...}
 results/<ds>/             descriptors/ (npy caches, ignored), selection/ (tracked),
                           selection_export/ (tracked), analysis/ (small csv tracked)
 results/summary/          cross-element summary tables per sampler (tracked)
 plotting/data/<tag>/      exported .dat files per (dataset, aggregation, sampler) — tracked
-figures/<tag>/fig_*.png   publication figures — tracked
+figures/<tag>/fig_*.png   pipeline figures — tracked
 ```
 
-## Quick start
+## Selection and analysis pipeline
+
+The `lsp` package computes the latent spaces, runs the samplers and produces the
+composition, distance and embedding analyses for one dataset at a time. It also computes
+exploratory analyses that are not part of the manuscript (QUESTS information metrics,
+effective dimensionality, cross-space comparison, label-space coverage).
+
+### Quick start
 
 ```bash
 uv sync                                        # exact environment from uv.lock (Python 3.13)
